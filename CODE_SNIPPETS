@@ -1,0 +1,16 @@
+# ADAS - Python Code Snippets
+
+This folder contains supplementary Python demonstration
+snippets for the Agricultural Data Analysis System.
+
+## Modules
+
+1. Farm Data Collection
+2. Agricultural Data Validation
+3. Crop Yield Analysis
+4. Crop Comparison
+5. Weather Observation Management
+6. Agricultural Summary Report
+
+Note: These are demonstration snippets, not a complete
+working application.
